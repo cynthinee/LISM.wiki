@@ -3,7 +3,7 @@ I would like to give recognition to all the wonderful people who have been a par
 -Cynthia Mari Orozco, creator of LIS Microaggressions
 
 # Publications
-* Elvia Arroyo-Ramirez, Rose L. Chou, Jenna Freedman, Simone Fujita, & Cynthia Mari Orozco. “The Long Reach of a Long Arm Stapler: Calling in Microaggressions in the LIS Field through Zine Work”, Library Trends (Spring 2018, forthcoming!).
+* Elvia Arroyo-Ramirez, Rose L. Chou, Jenna Freedman, Simone Fujita, & Cynthia Mari Orozco. “[The Reach of a Long-Arm Stapler: Calling in Microaggressions in the LIS Field through Zine Work](https://muse.jhu.edu/article/706991)”, Library Trends (Summer 2018) ([OA preprint version](https://dra.american.edu/islandora/object/auislandora%3A77643))
 
 * Zine Vol. 2. Issue 3 - August 2016 - Edited by Cynthia Mari Orozco, Erika Montenegro, & Simone Fujita. Cover art by Simone Fujita. 
 
