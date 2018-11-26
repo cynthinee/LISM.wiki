@@ -9,7 +9,7 @@ I would like to give recognition to all the wonderful people who have been a par
 
 * Zine Vol. 2 Issue 2 - May 2016 - Edited by Elvia Arroyo-Ramirez, Rose Chou, & Jenna Freedman. Cover Art by Elvia Arroyo-Ramirez and Rose Chou. Special Guests: Celia C. Pérez & Jenna Freedman. 
 
-* Cynthia Mari Orozco. “Valuing our Colleagues, Valuing Diversity: Addressing Microaggressions in Academic Libraries” (Invited paper). California Academic & Research Libraries (CARL) Conference. Costa Mesa, CA. April 2, 2016. 
+* Cynthia Mari Orozco. “[Valuing our Colleagues, Valuing Diversity: Addressing Microaggressions in Academic Libraries](http://conf2016.carl-acrl.org/wp-content/uploads/2016/05/Orozco_CARLInvitedPaper_finalversion.pdf)” (Invited paper). California Academic & Research Libraries (CARL) Conference. Costa Mesa, CA. April 2, 2016. 
 
 * Zine Vol. 2 Issue 1 - January 2016 - Edited by Cynthia Mari Orozco, Erika Montenegro, & Simone Fujita. Cover art by Louvic Cabrera. 
 
