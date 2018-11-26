@@ -1,1 +1,3 @@
-Welcome to the LISM wiki!
+Hello! Welcome to LIS Microaggressions, an online space for those working in libraries, archives and information fields to share our experiences with microaggressions within the profession. Inspired by recent grassroots social media movements, such as [The Microaggressions Project](https://microaggressions.tumblr.com/), and [I, Too, Am Harvard](https://itooamharvard.tumblr.com/), this space aims to identify, acknowledge, and overcome the microaggressions that continue to exist in our profession and that are the real, lived, experiences of LIS professionals from marginalized communities today.
+
+Email: LISmicroaggressions@gmail.com
